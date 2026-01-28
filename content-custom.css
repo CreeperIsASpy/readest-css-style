@@ -6,6 +6,12 @@ body {
 	background-repeat: no-repeat !important;
 	background-color: transparent !important;
 }
+p, div, blockquote, li, span, h1, h2, h3, h4 {
+	background-color: rgba(0, 0, 0, .5) !important;
+	padding: 10px !important;
+	page-break-inside: avoid !important;
+	border-radius: 38px !important;
+}
 @media (min-aspect-ratio: 16/9) {
 	body {
 		background-image: none !important;
