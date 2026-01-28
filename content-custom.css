@@ -1,0 +1,13 @@
+body {
+	background-image: url('https://www.helloimg.com/i/2026/01/29/697a57d41a2bf.png') !important;
+	background-size: auto 100vh !important;
+	background-position: center center !important;
+	background-attachment: fixed !important;
+	background-repeat: no-repeat !important;
+	background-color: transparent !important;
+}
+@media (min-aspect-ratio: 16/9) {
+	body {
+		background-image: none !important;
+	}
+}
